@@ -1,0 +1,21 @@
+# KiCad auto-save and backups
+*.kicad_prl
+**/_autosave-*
+**/backups/
+**/.history/
+
+# KiCad lock files
+*.lck
+
+# Gerber / fabrication outputs (regenerated from source)
+**/gerbers/
+**/fab/
+
+# FlatCAM / CAM outputs
+*.nc
+*.gcode
+
+# KiCad 3D cache
+**/.cache/
+**/fp-info-cache
+
